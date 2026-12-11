@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Muhammad Anwar Ismail 👋
+# Hi, I'm Muhammad Anwar Ismail
 
 **Informatics Engineering Student @ UNESA · Rust Systems & CLI Tooling · Full-Stack Web & Cybersecurity**
 
@@ -14,11 +14,13 @@
 
 ## About Me
 
-- 🎓 Informatics Engineering undergraduate at **Universitas Negeri Surabaya (UNESA)**
-- 🦀 Building fast, cross-platform CLI & desktop utilities in **Rust** and **Python**
-- 🌐 Developing full-stack web applications with **TypeScript, React, Svelte, Laravel, and FastAPI**
-- 🔐 Exploring **Cybersecurity**, media automation workflows, and distributed **Big Data** pipelines
-- ⚙️ Most tools are configured with automated cross-platform **GitHub Actions** builds (**Windows & Linux**)
+<p>
+  <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%238b949e" width="16" height="16" align="absmiddle" alt="" />&nbsp;&nbsp;Informatics Engineering undergraduate at <strong>Universitas Negeri Surabaya (UNESA)</strong><br />
+  <img src="https://api.iconify.design/lucide/terminal.svg?color=%238b949e" width="16" height="16" align="absmiddle" alt="" />&nbsp;&nbsp;Building fast, cross-platform CLI &amp; desktop utilities in <strong>Rust</strong> and <strong>Python</strong><br />
+  <img src="https://api.iconify.design/lucide/globe.svg?color=%238b949e" width="16" height="16" align="absmiddle" alt="" />&nbsp;&nbsp;Developing full-stack web applications with <strong>TypeScript, React, Svelte, Laravel, and FastAPI</strong><br />
+  <img src="https://api.iconify.design/lucide/shield-check.svg?color=%238b949e" width="16" height="16" align="absmiddle" alt="" />&nbsp;&nbsp;Exploring <strong>Cybersecurity</strong>, media automation workflows, and distributed <strong>Big Data</strong> pipelines<br />
+  <img src="https://api.iconify.design/lucide/workflow.svg?color=%238b949e" width="16" height="16" align="absmiddle" alt="" />&nbsp;&nbsp;Most tools are configured with automated cross-platform <strong>GitHub Actions</strong> builds (<strong>Windows &amp; Linux</strong>)
+</p>
 
 ---
 
