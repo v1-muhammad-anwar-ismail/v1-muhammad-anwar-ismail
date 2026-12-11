@@ -147,10 +147,16 @@ Blade                    1 repo              ██░░░░░░░░░�
 
 <div align="center">
   <a href="https://github.com/v1-muhammad-anwar-ismail/github-stats">
-    <img src="https://github.com/v1-muhammad-anwar-ismail/github-stats/blob/generated/overview.svg#gh-dark-mode-only" alt="GitHub Stats Overview" />
-    <img src="https://github.com/v1-muhammad-anwar-ismail/github-stats/blob/generated/languages.svg#gh-dark-mode-only" alt="GitHub Top Languages" />
-    <img src="https://github.com/v1-muhammad-anwar-ismail/github-stats/blob/generated/overview.svg#gh-light-mode-only" alt="GitHub Stats Overview" />
-    <img src="https://github.com/v1-muhammad-anwar-ismail/github-stats/blob/generated/languages.svg#gh-light-mode-only" alt="GitHub Top Languages" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/v1-muhammad-anwar-ismail/github-stats/raw/generated/overview.svg#gh-dark-mode-only" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github.com/v1-muhammad-anwar-ismail/github-stats/raw/generated/overview.svg#gh-light-mode-only" />
+      <img alt="GitHub Stats Overview" src="https://github.com/v1-muhammad-anwar-ismail/github-stats/raw/generated/overview.svg#gh-light-mode-only" />
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/v1-muhammad-anwar-ismail/github-stats/raw/generated/languages.svg#gh-dark-mode-only" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github.com/v1-muhammad-anwar-ismail/github-stats/raw/generated/languages.svg#gh-light-mode-only" />
+      <img alt="GitHub Top Languages" src="https://github.com/v1-muhammad-anwar-ismail/github-stats/raw/generated/languages.svg#gh-light-mode-only" />
+    </picture>
   </a>
 </div>
 
