@@ -62,7 +62,83 @@
 ## Coding Metrics (WakaTime & GitHub Activity)
 
 <!--START_SECTION:waka-->
-*(Menunggu sinkronisasi pertama dari workflow **Waka Readme** setelah secret `WAKATIME_API_KEY` & `GH_TOKEN` ditambahkan.)*
+![Code Time](http://img.shields.io/badge/Code%20Time-0%20secs-blue?style=flat)
+
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+
+**🐱 My GitHub Data** 
+
+> 📦 270.4 kB Used in GitHub's Storage 
+ > 
+> 🏆 108 Contributions in the Year 2026
+ > 
+> 🚫 Not Opted to Hire
+ > 
+> 📜 15 Public Repositories 
+ > 
+> 🔑 2 Private Repositories 
+ > 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                18 commits          █████░░░░░░░░░░░░░░░░░░░░   21.69 % 
+🌆 Daytime                32 commits          ██████████░░░░░░░░░░░░░░░   38.55 % 
+🌃 Evening                33 commits          ██████████░░░░░░░░░░░░░░░   39.76 % 
+🌙 Night                  0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+```
+📅 **I'm Most Productive on Thursday** 
+
+```text
+Monday                   7 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
+Tuesday                  18 commits          █████░░░░░░░░░░░░░░░░░░░░   21.69 % 
+Wednesday                1 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
+Thursday                 30 commits          █████████░░░░░░░░░░░░░░░░   36.14 % 
+Friday                   11 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.25 % 
+Saturday                 16 commits          █████░░░░░░░░░░░░░░░░░░░░   19.28 % 
+Sunday                   0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+💬 Programming Languages: 
+No Activity Tracked This Week
+
+🔥 Editors: 
+No Activity Tracked This Week
+
+🐱‍💻 Projects: 
+No Activity Tracked This Week
+
+💻 Operating System: 
+No Activity Tracked This Week
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
+```
+
+**I Mostly Code in Rust** 
+
+```text
+Rust                     5 repos             ████████░░░░░░░░░░░░░░░░░   31.25 % 
+Python                   4 repos             ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+TypeScript               4 repos             ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+Zig                      1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+Blade                    1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+```
+
+
+
+**Timeline**
+
+![Lines of Code chart](https://raw.githubusercontent.com/v1-muhammad-anwar-ismail/v1-muhammad-anwar-ismail/main/assets/bar_graph.png)
+
+
+ Last Updated on 11/12/2026 11:27:40 UTC
 <!--END_SECTION:waka-->
 
 ---
