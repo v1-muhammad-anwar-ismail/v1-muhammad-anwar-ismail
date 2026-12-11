@@ -1,0 +1,83 @@
+<div align="center">
+
+# Hi, I'm Muhammad Anwar Ismail 👋
+
+**Informatics Engineering Student @ UNESA · Rust Systems & CLI Tooling · Full-Stack Web & Cybersecurity**
+
+[![GitHub](https://img.shields.io/badge/GitHub-v1--muhammad--anwar--ismail-181717?style=flat-square&logo=github)](https://github.com/v1-muhammad-anwar-ismail)
+[![Location](https://img.shields.io/badge/Location-East%20Java%2C%20Indonesia-0EA5E9?style=flat-square)](https://github.com/v1-muhammad-anwar-ismail)
+[![Focus](https://img.shields.io/badge/Focus-Rust%20CLI%20%7C%20Full--Stack%20%7C%20CyberSec-2563EB?style=flat-square)](https://github.com/v1-muhammad-anwar-ismail?tab=repositories)
+
+</div>
+
+---
+
+## About Me
+
+- 🎓 Informatics Engineering undergraduate at **Universitas Negeri Surabaya (UNESA)**
+- 🦀 Building fast, cross-platform CLI & desktop utilities in **Rust** and **Python**
+- 🌐 Developing full-stack web applications with **TypeScript, React, Svelte, Laravel, and FastAPI**
+- 🔐 Exploring **Cybersecurity**, media automation workflows, and distributed **Big Data** pipelines
+- ⚙️ Most tools are configured with automated cross-platform **GitHub Actions** builds (**Windows & Linux**)
+
+---
+
+## Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+---
+
+## Featured Projects & Ecosystem
+
+| Project | Stack | Description |
+|---|---|---|
+| [**CleanDisk**](https://github.com/v1-muhammad-anwar-ismail/CleanDisk) | `Rust` | Cross-platform parallel disk analyzer & interactive cleanup CLI with live progress |
+| [**IQiyi-Downloader**](https://github.com/v1-muhammad-anwar-ismail/IQiyi-Downloader) | `Python` | Non-DRM 4K/HEVC downloader with multi-audio, multi-sub & MKV muxing (Win/Linux releases) |
+| [**JinwooEncoder**](https://github.com/v1-muhammad-anwar-ismail/JinwooEncoder) | `Rust · FFmpeg` | Lightweight desktop GUI & CLI encoder for H.264 8-bit & HEVC 10-bit anime workflows |
+| [**JinwooSub**](https://github.com/v1-muhammad-anwar-ismail/JinwooSub) | `Rust · MKVToolNix` | Subtitle processing, OCR & automated MKV multiplexing CLI suite |
+| [**JinwooUploader**](https://github.com/v1-muhammad-anwar-ismail/JinwooUploader) | `Rust · Go` | Resumable chunked multi-host uploader with failover & JSON manifest export |
+| [**JinwooDescriptions**](https://github.com/v1-muhammad-anwar-ismail/JinwooDescriptions) | `Rust · Go` | Automated release description, screenshot uploader & torrent helper |
+| [**Gym-Vision**](https://github.com/v1-muhammad-anwar-ismail/Gym-Vision) | `React · Laravel · FastAPI` | AI pose estimation & lifting form evaluation platform powered by MediaPipe |
+| [**SIM-LAB**](https://github.com/v1-muhammad-anwar-ismail/SIM-LAB) | `Laravel · Blade` | Integrated laboratory equipment & room booking platform for UNESA |
+| [**Big-Data**](https://github.com/v1-muhammad-anwar-ismail/Big-Data) | `Hadoop · Spark · Python` | Distributed systems labs & *Issue Attention Cycle* big data analytics pipeline |
+
+---
+
+## Coding Metrics (WakaTime & GitHub Activity)
+
+<!--START_SECTION:waka-->
+*(Menunggu sinkronisasi pertama dari workflow **Waka Readme** setelah secret `WAKATIME_API_KEY` & `GH_TOKEN` ditambahkan.)*
+<!--END_SECTION:waka-->
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+  <a href="https://github.com/v1-muhammad-anwar-ismail/github-stats">
+    <img src="https://github.com/v1-muhammad-anwar-ismail/github-stats/blob/generated/overview.svg#gh-dark-mode-only" alt="GitHub Stats Overview" />
+    <img src="https://github.com/v1-muhammad-anwar-ismail/github-stats/blob/generated/languages.svg#gh-dark-mode-only" alt="GitHub Top Languages" />
+    <img src="https://github.com/v1-muhammad-anwar-ismail/github-stats/blob/generated/overview.svg#gh-light-mode-only" alt="GitHub Stats Overview" />
+    <img src="https://github.com/v1-muhammad-anwar-ismail/github-stats/blob/generated/languages.svg#gh-light-mode-only" alt="GitHub Top Languages" />
+  </a>
+</div>
+
+<p align="center">
+  <sub>Stats generated via <a href="https://github.com/jstrieb/github-stats">jstrieb/github-stats</a> & <a href="https://github.com/anmol098/waka-readme-stats">anmol098/waka-readme-stats</a></sub>
+</p>
