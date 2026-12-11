@@ -28,3 +28,27 @@ jobs:
           SHOW_TIMEZONE: "Asia/Jakarta"
           LOCALE: "en"
           COMMIT_BY_ME: "True"
+
+      - name: Checkout latest README after metrics update
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GH_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Replace WakaTime emojis with monochrome Lucide icons
+        run: python .github/scripts/clean_waka_icons.py
+
+      - name: Commit polished README
+        run: |
+          git config user.name "v1-muhammad-anwar-ismail"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "style: replace WakaTime emojis with monochrome Lucide icons"
+            git push
+          fi
