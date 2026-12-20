@@ -64,31 +64,29 @@
 ## Coding Metrics (WakaTime & GitHub Activity)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%20hr%2034%20mins-blue?style=flat)
+![Code Time](https://img.shields.io/badge/Code%20Time-1%20hr%2034%20mins-blue?style=flat-square) ![Profile Views](https://img.shields.io/badge/Profile%20Views-10-blue?style=flat-square)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-10-blue?style=flat)
+<img src="https://api.iconify.design/lucide/github.svg?color=%238b949e" width="16" height="16" align="absmiddle" alt="" /> **My GitHub Data** 
 
-**🐱 My GitHub Data** 
-
-> 📦 270.8 kB Used in GitHub's Storage 
+> <img src="https://api.iconify.design/lucide/hard-drive.svg?color=%238b949e" width="15" height="15" align="absmiddle" alt="" /> 270.8 kB Used in GitHub's Storage 
  > 
-> 🏆 133 Contributions in the Year 2026
+> <img src="https://api.iconify.design/lucide/trophy.svg?color=%238b949e" width="15" height="15" align="absmiddle" alt="" /> 133 Contributions in the Year 2026
  > 
-> 🚫 Not Opted to Hire
+> <img src="https://api.iconify.design/lucide/circle-slash.svg?color=%238b949e" width="15" height="15" align="absmiddle" alt="" /> Not Opted to Hire
  > 
-> 📜 15 Public Repositories 
+> <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%238b949e" width="15" height="15" align="absmiddle" alt="" /> 15 Public Repositories 
  > 
-> 🔑 2 Private Repositories 
+> <img src="https://api.iconify.design/lucide/lock.svg?color=%238b949e" width="15" height="15" align="absmiddle" alt="" /> 2 Private Repositories 
  > 
-**I'm an Early 🐤** 
+<img src="https://api.iconify.design/lucide/sunrise.svg?color=%238b949e" width="16" height="16" align="absmiddle" alt="" /> **I'm an Early Riser** 
 
 ```text
-🌞 Morning                22 commits          █████░░░░░░░░░░░░░░░░░░░░   19.82 % 
-🌆 Daytime                37 commits          ████████░░░░░░░░░░░░░░░░░   33.33 % 
-🌃 Evening                46 commits          ██████████░░░░░░░░░░░░░░░   41.44 % 
-🌙 Night                  6 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
+Morning                  22 commits          █████░░░░░░░░░░░░░░░░░░░░   19.82 % 
+Daytime                  37 commits          ████████░░░░░░░░░░░░░░░░░   33.33 % 
+Evening                  46 commits          ██████████░░░░░░░░░░░░░░░   41.44 % 
+Night                    6 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
 ```
-📅 **I'm Most Productive on Thursday** 
+<img src="https://api.iconify.design/lucide/calendar.svg?color=%238b949e" width="16" height="16" align="absmiddle" alt="" /> **I'm Most Productive on Thursday** 
 
 ```text
 Monday                   11 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.91 % 
@@ -101,35 +99,35 @@ Sunday                   6 commits           █░░░░░░░░░░�
 ```
 
 
-📊 **This Week I Spent My Time On** 
+<img src="https://api.iconify.design/lucide/bar-chart-2.svg?color=%238b949e" width="16" height="16" align="absmiddle" alt="" /> **This Week I Spent My Time On** 
 
 ```text
-💬 Programming Languages: 
+Programming Languages: 
 JSON                     44 mins             ████████████████████░░░░░   79.49 % 
 Rust                     6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.89 % 
 Markdown                 4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.91 % 
 Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
 TOML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
-🔥 Editors: 
+Editors: 
 Antigravity IDE          55 mins             █████████████████████████   100.00 % 
 
-🐱‍💻 Projects: 
+Projects: 
 JinwooUploader           50 mins             ███████████████████████░░   90.43 % 
 JinwooEncoder            5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.31 % 
 JinwooDescription        0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
-💻 Operating System: 
+Operating System: 
 Windows                  55 mins             █████████████████████████   100.00 % 
 ```
 
-🤖 **AI Coding This Week** 
+<img src="https://api.iconify.design/lucide/cpu.svg?color=%238b949e" width="16" height="16" align="absmiddle" alt="" /> **AI Coding This Week** 
 
 ```text
 No AI Coding Activity Tracked This Week
 ```
 
-**I Mostly Code in Rust** 
+<img src="https://api.iconify.design/lucide/code-2.svg?color=%238b949e" width="16" height="16" align="absmiddle" alt="" /> **I Mostly Code in Rust** 
 
 ```text
 Rust                     5 repos             ████████░░░░░░░░░░░░░░░░░   31.25 % 
@@ -141,7 +139,7 @@ C                        1 repo              ██░░░░░░░░░�
 
 
 
-**Timeline**
+<img src="https://api.iconify.design/lucide/trending-up.svg?color=%238b949e" width="16" height="16" align="absmiddle" alt="" /> **Timeline**
 
 ![Lines of Code chart](https://raw.githubusercontent.com/v1-muhammad-anwar-ismail/v1-muhammad-anwar-ismail/main/assets/bar_graph.png)
 
